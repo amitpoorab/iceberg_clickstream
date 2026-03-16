@@ -1,7 +1,5 @@
 # Generated data
-data/*.csv
-data/*.parquet
-data/*.json
+data/
 
 # Python
 __pycache__/
